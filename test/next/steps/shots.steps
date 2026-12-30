@@ -1,0 +1,24 @@
+1 until print_basic 1
+2 until light 8
+9 snap title
+10 press _
+12 release
+13 until light 0
+14 until print_from 0x2D
+15 until light 8
+18 poke game 7 21
+20 press 6
+26 release
+27 until playing 1
+28 until light 8
+29 poke game 13 03
+29 poke game 12 03
+29 poke game 9 14
+40 until tunnel+31 4
+41 snap tunnel
+42 poke tunnel 9 0100
+43 until playing 2
+900 until reactor+170 0
+901 until reactor+152 9
+902 snap reactor
+903 end

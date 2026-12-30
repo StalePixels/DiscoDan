@@ -1,0 +1,26 @@
+1 until print_basic 1
+2 until light 8
+10 press _
+12 release
+13 until light 0
+14 until print_from 0x2D
+15 until light 8
+20 press 0
+26 release
+27 until playing 1
+28 until light 8
+29 poke tunnel 9 0100
+30 until playing 2
+31 until game+13 0xEF
+32 poke game 13 20
+33 poke reactor 3 00ff3c00ff3c00ff3c00ff3c00ff3c00ff3c00ff3c00ff3c00ff3c00ff3c00ff3c00ff3c00ff3c00ff3c00ff3c00ff3c00ff3c00ff3c00ff3c00ff3c00ff3c00ff3c00ff3c
+34 poke reactor 139 17
+35 until bonus 1
+40 snap bonus
+41 until reactor+172 1
+90 snap up1
+200 snap up2
+201 until playing 1
+202 show game 17
+203 show ticks_late 2
+204 end

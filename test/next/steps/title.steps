@@ -1,0 +1,21 @@
+1 until print_basic 1
+2 until light 8
+3 snap line1
+10 until print_from 0x42
+40 snap line2
+41 until print_from 0x3D
+70 snap line3
+71 until print_from 0xB0
+100 snap line4
+101 until print_from 0xD9
+130 snap line5
+131 until print_from 0x05
+160 snap line6
+161 until print_from 0xF6
+190 snap again
+191 press _
+197 release
+198 until print_from 0x2D
+199 until light 8
+210 snap menu
+211 end

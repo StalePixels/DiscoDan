@@ -1,0 +1,51 @@
+{
+ "regions": [
+  {"name": "code", "page": 48, "first": "0xBB80", "pieces": [{"file": 1, "offset": 3455, "length": 16100}]},
+  {"name": "basic", "page": 50, "first": "0x0000", "pieces": [{"file": 1, "offset": 70, "length": 3354}]}
+ ],
+ "groups": [
+  {"name": "code", "region": "code", "page": 52, "pages": 2, "pictures": ["cast"]},
+  {"name": "basic", "region": "basic", "page": 51, "pages": 0, "pictures": []}
+ ],
+ "sets": [
+  {"name": "cast", "first": 0, "count": 256}
+ ],
+ "pictures": [
+  {"id": "cast/dan1", "region": "code", "address": "0xEC00", "kind": "bitmap", "width_bytes": 2, "height": 31, "sets": ["cast"]},
+  {"id": "cast/dan2", "region": "code", "address": "0xEC3E", "kind": "bitmap", "width_bytes": 2, "height": 31, "sets": ["cast"]},
+  {"id": "cast/dan3", "region": "code", "address": "0xEC7C", "kind": "bitmap", "width_bytes": 2, "height": 31, "sets": ["cast"]},
+  {"id": "cast/dan4", "region": "code", "address": "0xECBA", "kind": "bitmap", "width_bytes": 2, "height": 31, "sets": ["cast"]},
+  {"id": "cast/dan5", "region": "code", "address": "0xECF8", "kind": "bitmap", "width_bytes": 2, "height": 31, "sets": ["cast"]},
+  {"id": "cast/dan6", "region": "code", "address": "0xED36", "kind": "bitmap", "width_bytes": 2, "height": 31, "sets": ["cast"]},
+  {"id": "cast/ron1", "region": "code", "address": "0xD059", "kind": "bitmap", "width_bytes": 2, "height": 24, "sets": ["cast"]},
+  {"id": "cast/ron2", "region": "code", "address": "0xD089", "kind": "bitmap", "width_bytes": 2, "height": 24, "sets": ["cast"]},
+  {"id": "cast/ron3", "region": "code", "address": "0xD0B9", "kind": "bitmap", "width_bytes": 2, "height": 24, "sets": ["cast"]},
+  {"id": "cast/atom1", "region": "code", "address": "0xEA81", "kind": "bitmap", "width_bytes": 2, "height": 10, "sets": ["cast"]},
+  {"id": "cast/atom2", "region": "code", "address": "0xEA95", "kind": "bitmap", "width_bytes": 2, "height": 10, "sets": ["cast"]},
+  {"id": "cast/atom3", "region": "code", "address": "0xEAA9", "kind": "bitmap", "width_bytes": 2, "height": 10, "sets": ["cast"]},
+  {"id": "cast/blast1", "region": "code", "address": "0xC413", "kind": "bitmap", "width_bytes": 2, "height": 31, "sets": ["cast"]},
+  {"id": "cast/blast2", "region": "code", "address": "0xC451", "kind": "bitmap", "width_bytes": 2, "height": 31, "sets": ["cast"]},
+  {"id": "cast/blast3", "region": "code", "address": "0xC48D", "kind": "bitmap", "width_bytes": 2, "height": 31, "sets": ["cast"]},
+  {"id": "cast/run1", "region": "code", "address": "0xD515", "kind": "bitmap", "width_bytes": 2, "height": 25, "sets": ["cast"]},
+  {"id": "cast/run2", "region": "code", "address": "0xD54F", "kind": "bitmap", "width_bytes": 2, "height": 25, "sets": ["cast"]},
+  {"id": "cast/run3", "region": "code", "address": "0xD42D", "kind": "bitmap", "width_bytes": 2, "height": 25, "sets": ["cast"]},
+  {"id": "cast/run4", "region": "code", "address": "0xD467", "kind": "bitmap", "width_bytes": 2, "height": 25, "sets": ["cast"]},
+  {"id": "cast/run5", "region": "code", "address": "0xD4A1", "kind": "bitmap", "width_bytes": 2, "height": 25, "sets": ["cast"]},
+  {"id": "cast/run6", "region": "code", "address": "0xD4DB", "kind": "bitmap", "width_bytes": 2, "height": 25, "sets": ["cast"]},
+  {"id": "cast/hole1", "region": "code", "address": "0xD8D0", "kind": "bitmap", "width_bytes": 2, "height": 8, "sets": ["cast"]},
+  {"id": "cast/hole2", "region": "code", "address": "0xD8E0", "kind": "bitmap", "width_bytes": 2, "height": 8, "sets": ["cast"]},
+  {"id": "cast/hole3", "region": "code", "address": "0xD8F0", "kind": "bitmap", "width_bytes": 2, "height": 8, "sets": ["cast"]},
+  {"id": "cast/hole4", "region": "code", "address": "0xD900", "kind": "bitmap", "width_bytes": 2, "height": 8, "sets": ["cast"]},
+  {"id": "cast/hole5", "region": "code", "address": "0xD910", "kind": "bitmap", "width_bytes": 2, "height": 8, "sets": ["cast"]},
+  {"id": "cast/hole6", "region": "code", "address": "0xD920", "kind": "bitmap", "width_bytes": 2, "height": 8, "sets": ["cast"]},
+  {"id": "cast/hole7", "region": "code", "address": "0xD930", "kind": "bitmap", "width_bytes": 2, "height": 8, "sets": ["cast"]},
+  {"id": "cast/pac1", "region": "code", "address": "0xDCE9", "kind": "bitmap", "width_bytes": 2, "height": 16, "sets": ["cast"]},
+  {"id": "cast/pac2", "region": "code", "address": "0xDCC9", "kind": "bitmap", "width_bytes": 2, "height": 16, "sets": ["cast"]},
+  {"id": "cast/pac3", "region": "code", "address": "0xDCA9", "kind": "bitmap", "width_bytes": 2, "height": 16, "sets": ["cast"]},
+  {"id": "cast/pac4", "region": "code", "address": "0xDC89", "kind": "bitmap", "width_bytes": 2, "height": 16, "sets": ["cast"]},
+  {"id": "cast/pac5", "region": "code", "address": "0xDC69", "kind": "bitmap", "width_bytes": 2, "height": 16, "sets": ["cast"]},
+  {"id": "cast/pac6", "region": "code", "address": "0xDC49", "kind": "bitmap", "width_bytes": 2, "height": 16, "sets": ["cast"]},
+  {"id": "cast/pac7", "region": "code", "address": "0xDC29", "kind": "bitmap", "width_bytes": 2, "height": 16, "sets": ["cast"]}
+ ],
+ "data": []
+}

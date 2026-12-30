@@ -1,0 +1,28 @@
+1 until print_basic 1
+2 until light 8
+10 press _
+12 release
+13 until light 0
+14 until print_from 0x2D
+15 until light 8
+20 press 0
+26 release
+27 until playing 1
+28 until light 8
+29 until tunnel+7 10
+30 poke game 10 01
+31 until tunnel+32 3
+32 snap a
+33 until tunnel+32 5
+34 snap b
+35 until tunnel+32 6
+36 snap c
+37 until tunnel+32 7
+38 snap d
+44 snap e
+45 until game+1 4
+52 snap fall1
+62 snap fall2
+70 snap fall3
+130 snap again
+131 end

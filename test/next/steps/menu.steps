@@ -1,0 +1,39 @@
+1 until print_basic 1
+2 until light 8
+10 press _
+12 release
+13 until light 0
+14 until print_from 0x2D
+15 until light 8
+20 press 7
+26 release
+30 until print_from 0x45
+31 until sound_on 0
+40 press 7
+46 release
+50 until sound_on 1
+60 press 1
+66 release
+75 press 0
+81 release
+82 until playing 1
+83 until light 8
+84 show game 1
+110 press 8
+140 release
+150 show tunnel 6
+151 press ^0
+158 release
+159 until playing 0
+160 until print_from 0x2D
+161 until light 8
+170 poke tune_notes 0 0100
+171 until playing 1
+172 until light 8
+173 show game 1
+300 press A
+306 release
+307 until playing 0
+308 until print_from 0x2D
+309 until light 8
+310 end

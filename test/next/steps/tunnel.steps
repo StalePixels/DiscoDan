@@ -1,0 +1,25 @@
+1 until print_basic 1
+2 until light 8
+10 press _
+12 release
+13 until light 0
+14 until print_from 0x2D
+15 until light 8
+20 press 0
+26 release
+27 until playing 1
+28 until light 8
+60 snap run
+61 press Q
+100 release
+120 snap left
+121 press P
+126 release
+131 snap jump
+300 snap later
+301 poke tunnel 9 0100
+302 until playing 2
+330 snap beam
+420 snap reactor
+421 show ticks_late 2
+422 end

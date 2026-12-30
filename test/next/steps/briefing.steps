@@ -1,0 +1,65 @@
+1 until print_basic 1
+2 until light 8
+10 press _
+12 release
+13 until light 0
+14 until print_from 0x2D
+15 until light 8
+20 press 4
+26 release
+30 until print_from 0x26
+31 until light 8
+40 snap page1
+41 press #
+47 release
+48 until light 0
+50 until print_from 0x26
+51 until light 8
+60 snap page2
+61 press #
+67 release
+68 until light 0
+70 until print_from 0x26
+71 until light 8
+80 snap page3
+81 press #
+87 release
+88 until light 0
+90 until print_from 0x26
+91 until light 8
+100 snap page4
+101 press #
+107 release
+108 until light 0
+110 until print_from 0x26
+111 until light 8
+120 snap page5
+121 press #
+127 release
+128 until light 0
+130 until print_from 0x26
+131 until light 8
+140 snap page6
+141 press #
+147 release
+148 until light 0
+150 until print_from 0x26
+151 until light 8
+160 snap page7
+161 press #
+167 release
+168 until light 0
+170 until print_from 0x26
+171 until light 8
+180 snap page8
+181 press #
+187 release
+188 until light 0
+190 until print_from 0x2D
+191 until light 8
+198 press 5
+204 release
+205 until print_from 0x86
+206 until light 8
+215 snap scores
+216 end

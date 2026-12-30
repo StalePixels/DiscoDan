@@ -1,0 +1,28 @@
+1 until print_basic 1
+2 until light 8
+10 press _
+12 release
+13 until light 0
+14 until print_from 0x2D
+15 until light 8
+18 poke game 7 21
+20 press 6
+26 release
+27 until playing 1
+28 until light 8
+29 poke game 13 04
+29 poke game 12 04
+29 poke game 9 14
+40 poke tunnel 9 0100
+50 snap exit
+60 snap exit2
+70 until playing 2
+90 snap beam
+600 snap r1
+900 snap r2
+1100 snap r3
+1300 snap r4
+1500 snap r5
+1700 snap r6
+1701 show ticks_late 2
+1702 end

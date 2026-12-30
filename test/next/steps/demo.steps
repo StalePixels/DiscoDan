@@ -1,0 +1,19 @@
+1 until print_basic 1
+2 until light 8
+10 press _
+12 release
+13 until light 0
+14 until print_from 0x2D
+15 until light 8
+20 press 6
+26 release
+27 until playing 1
+28 until light 8
+100 snap a
+200 snap b
+300 snap c
+400 snap d
+600 snap e
+800 snap f
+801 show ticks_late 2
+802 end

@@ -1,0 +1,58 @@
+1 until print_basic 1
+2 until light 8
+10 press _
+12 release
+13 until light 0
+14 until print_from 0x2D
+15 until light 8
+20 press 0
+26 release
+27 until playing 1
+28 until light 8
+29 poke tunnel 9 0100
+30 until playing 2
+31 until light 8
+32 until game+13 0xEF
+33 poke game 1 01
+33 poke game 2 3030393837
+33 poke reactor 57 060000060000060000
+34 poke reactor 69 060000
+90 snap flash
+140 snap blows
+141 press W
+150 press _
+160 release
+200 snap turned
+201 press H
+206 release
+207 show ticks_late 2
+260 show reactor 80
+300 show reactor 80
+301 press A
+304 release
+310 poke game 13 11
+311 until reactor+162 0
+312 until reactor+177 1
+316 snap blast1
+340 until reactor+177 2
+344 snap blast2
+400 until print_from 0x30
+410 snap over
+411 until print_from 0x1E
+412 until light 8
+420 snap name
+430 press D
+435 release
+442 press A
+447 release
+454 press N
+459 release
+466 press $M
+471 release
+478 press ^0
+483 release
+490 press #
+495 release
+502 until print_from 0x86
+510 snap scores
+511 end
