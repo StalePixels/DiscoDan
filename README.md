@@ -6,6 +6,16 @@ It plays your own copy of the original. Dan, Ron, the atoms, the pacmen, the let
 
 <img src="docs/screenshots/title.png" width="320" height="256" alt="Dan points up at a mirror ball, on a dance floor of coloured tiles"> <img src="docs/screenshots/tunnel.png" width="320" height="256" alt="Dan runs down a tunnel of blue and magenta rings, toward a red laser"> <img src="docs/screenshots/reactor.png" width="320" height="256" alt="Dan shoots from a disc of the reactor, among atoms and the robot">
 
+## Get the game
+
+The game is on SPUN, the Next's package manager: [Disco Dan Enhancer](https://spun.nextbestnetwork.com/catalogue/tq4ikv). On a Next with SPUN:
+
+```
+.spun get tq4ikv
+```
+
+Or download the [zip](https://spun.nextbestnetwork.com/catalogue/tq4ikv/download) and copy its files to a folder on the SD card. The game's page is [www.stalepixels.com/dev/spooge/disco_dan](https://www.stalepixels.com/dev/spooge/disco_dan/).
+
 ## What you need
 
 - A ZX Spectrum Next, with 1 MB or 2 MB.
